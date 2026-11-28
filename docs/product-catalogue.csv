@@ -1,0 +1,148 @@
+sku,name,brand,category,subcategory,price_inr,mrp_inr,unit,in_stock,tags,rating,origin,allergens,url
+LL-PRO-001,Alphonso Mango,Konkan Coast Farms,produce,fruits,649,799,1 kg (4-5 fruits),yes,local;bestseller,4.1,"Ratnagiri, Maharashtra",,/product/alphonso-mango
+LL-PRO-002,Yelakki Bananas,Kaveri Hills Growers,produce,fruits,69,80,500 g (6-7 pcs),yes,local,4.7,"Mysuru, Karnataka",,/product/yelakki-bananas
+LL-PRO-003,Royal Gala Apples,Himalayan Orchard Co.,produce,fruits,189,220,4 pieces (about 700 g),yes,,3.9,"Kinnaur, Himachal Pradesh",,/product/royal-gala-apples
+LL-PRO-004,Nagpur Oranges,Vidarbha Citrus Collective,produce,fruits,119,140,1 kg,yes,local,4.3,"Nagpur, Maharashtra",,/product/nagpur-oranges
+LL-PRO-005,Bhagwa Pomegranate,Solapur Ruby Farms,produce,fruits,129,160,500 g (2 medium),yes,local;bestseller,4.7,"Solapur, Maharashtra",,/product/bhagwa-pomegranate
+LL-PRO-006,Seedless Green Grapes,Nashik Vineyard Co-op,produce,fruits,99,125,500 g,yes,local,3.8,"Nashik, Maharashtra",,/product/seedless-green-grapes
+LL-PRO-007,Ripe Papaya,Konkan Coast Farms,produce,fruits,79,95,1 piece (about 900 g),yes,local,4.4,"Ratnagiri, Maharashtra",,/product/ripe-papaya
+LL-PRO-008,Kiran Watermelon,Baramati Fresh,produce,fruits,149,180,1 piece (about 3 kg),yes,local,4.3,"Baramati, Maharashtra",,/product/kiran-watermelon
+LL-PRO-009,Hybrid Tomatoes,Sahyadri Fresh,produce,vegetables,35,45,500 g,yes,local;bestseller,4.2,"Narayangaon, Maharashtra",,/product/hybrid-tomatoes
+LL-PRO-010,Nashik Onions,Sahyadri Fresh,produce,vegetables,42,55,1 kg,yes,local;bestseller,4.8,"Nashik, Maharashtra",,/product/nashik-onions
+LL-PRO-011,Agra Potatoes,Sahyadri Fresh,produce,vegetables,39,50,1 kg,yes,local,4.6,"Agra, Uttar Pradesh",,/product/agra-potatoes
+LL-PRO-012,Organic Carrots,Nilgiri Organics,produce,organic,65,80,500 g,yes,organic;local,4.3,"Ooty, Tamil Nadu",,/product/organic-carrots
+LL-PRO-013,Broccoli Crowns,Nilgiri Organics,produce,vegetables,89,110,400 g,yes,local,4.1,"Ooty, Tamil Nadu",,/product/broccoli-crowns
+LL-PRO-014,Sweet Corn Cobs,Sahyadri Fresh,produce,vegetables,49,60,2 pieces,yes,local;bestseller,4.1,"Pune, Maharashtra",,/product/sweet-corn-cobs
+LL-PRO-015,Kagzi Lemons,Sahyadri Fresh,produce,vegetables,39,50,6 pieces,yes,local,3.7,"Akola, Maharashtra",,/product/kagzi-lemons
+LL-PRO-016,Organic Baby Spinach,Nilgiri Organics,produce,leafy-greens,59,75,200 g,yes,organic;vegan;bestseller,3.9,"Ooty, Tamil Nadu",,/product/organic-baby-spinach
+LL-PRO-017,Fresh Coriander Bunch,Sahyadri Fresh,produce,leafy-greens,15,20,1 bunch (about 100 g),yes,local,4.7,"Pune, Maharashtra",,/product/fresh-coriander-bunch
+LL-PRO-018,Fenugreek (Methi) Leaves,Sahyadri Fresh,produce,leafy-greens,25,30,1 bunch (about 250 g),yes,local,4.5,"Pune, Maharashtra",,/product/fenugreek-methi-leaves
+LL-PRO-019,Curry Leaves,Kaveri Hills Growers,produce,herbs-exotics,12,15,50 g,yes,local,3.9,"Mysuru, Karnataka",,/product/curry-leaves
+LL-PRO-020,Green Chillies,Sahyadri Fresh,produce,vegetables,14,18,100 g,yes,local,4,"Pune, Maharashtra",,/product/green-chillies
+LL-PRO-021,Hass Avocados,Coorg Estate Fruits,produce,herbs-exotics,229,280,2 pieces,yes,new,3.7,"Coorg, Karnataka",,/product/hass-avocados
+LL-PRO-022,Green Zucchini,Nilgiri Organics,produce,herbs-exotics,99,120,500 g (2-3 pcs),yes,vegan,3.9,"Ooty, Tamil Nadu",,/product/green-zucchini
+LL-PRO-023,Cherry Tomatoes,Nilgiri Organics,produce,herbs-exotics,109,135,250 g punnet,no,new,4.2,"Ooty, Tamil Nadu",,/product/cherry-tomatoes
+LL-DAI-001,Full Cream Milk,Deccan Dairy Co.,dairy-eggs,milk,72,76,1 L pouch,yes,local;bestseller,3.9,"Pune, Maharashtra",milk,/product/full-cream-milk
+LL-DAI-002,Toned Milk,Deccan Dairy Co.,dairy-eggs,milk,62,65,1 L pouch,yes,local,4.8,"Pune, Maharashtra",milk,/product/toned-milk
+LL-DAI-003,A2 Desi Cow Milk,Amrit Kund Gaushala,dairy-eggs,milk,98,110,1 L glass bottle,yes,local;bestseller,4.9,"Satara, Maharashtra",milk,/product/a2-desi-cow-milk
+LL-DAI-004,Unsweetened Oat Drink,Sattva Kitchen,dairy-eggs,milk,189,220,1 L carton,yes,vegan;new,4.3,Made in India with Australian oats,gluten,/product/unsweetened-oat-drink
+LL-DAI-005,Fresh Cream,Deccan Dairy Co.,dairy-eggs,milk,58,62,200 ml,yes,,3.9,"Pune, Maharashtra",milk,/product/fresh-cream
+LL-DAI-006,Thick Set Curd,Deccan Dairy Co.,dairy-eggs,curd-yogurt,52,58,400 g cup,yes,bestseller,4,"Pune, Maharashtra",milk,/product/thick-set-curd
+LL-DAI-007,Plain Greek Yogurt,Deccan Dairy Co.,dairy-eggs,curd-yogurt,89,99,200 g,yes,gluten-free;new,4.8,"Pune, Maharashtra",milk,/product/plain-greek-yogurt
+LL-DAI-008,Masala Buttermilk,Deccan Dairy Co.,dairy-eggs,curd-yogurt,18,20,200 ml,yes,local,4.7,"Pune, Maharashtra",milk,/product/masala-buttermilk
+LL-DAI-009,Malai Paneer,Deccan Dairy Co.,dairy-eggs,paneer-cheese,95,105,200 g,yes,bestseller;gluten-free,3.7,"Pune, Maharashtra",milk,/product/malai-paneer
+LL-DAI-010,Mature Cheddar Block,Meadow & Mill,dairy-eggs,paneer-cheese,175,199,200 g,yes,,4.7,Made in India,milk,/product/mature-cheddar-block
+LL-DAI-011,Shredded Mozzarella,Meadow & Mill,dairy-eggs,paneer-cheese,149,169,200 g,yes,bestseller,3.7,Made in India,milk,/product/shredded-mozzarella
+LL-DAI-012,Processed Cheese Slices,Meadow & Mill,dairy-eggs,paneer-cheese,120,130,10 slices (200 g),yes,,4.4,Made in India,milk,/product/processed-cheese-slices
+LL-DAI-013,Salted Butter,Deccan Dairy Co.,dairy-eggs,butter-ghee,58,62,100 g,yes,bestseller,3.7,"Pune, Maharashtra",milk,/product/salted-butter
+LL-DAI-014,Desi Ghee / देसी घी,Amrit Kund Gaushala,dairy-eggs,butter-ghee,349,399,500 ml jar,yes,bestseller;local,4.3,"Satara, Maharashtra",milk,/product/desi-ghee
+LL-DAI-015,Farm Fresh White Eggs,Hen House Collective,dairy-eggs,eggs,59,66,6 eggs,yes,bestseller,4.7,"Baramati, Maharashtra",egg,/product/farm-fresh-white-eggs
+LL-DAI-016,Free-Range Brown Eggs,Hen House Collective,dairy-eggs,eggs,99,115,6 eggs,yes,new;local,4.1,"Baramati, Maharashtra",egg,/product/free-range-brown-eggs
+LL-DAI-017,Quail Eggs,Hen House Collective,dairy-eggs,eggs,89,99,12 eggs,yes,,4.9,"Baramati, Maharashtra",egg,/product/quail-eggs
+LL-BAK-001,Whole Wheat Sandwich Bread,Saffron Oven,bakery,bread,55,60,400 g loaf,yes,bestseller;local,4.5,Pune bakehouse,gluten,/product/whole-wheat-sandwich-bread
+LL-BAK-002,Seeded Multigrain Loaf,Saffron Oven,bakery,bread,85,95,450 g loaf,yes,local,3.8,Pune bakehouse,gluten,/product/seeded-multigrain-loaf
+LL-BAK-003,Country Sourdough Loaf,Saffron Oven,bakery,bread,165,185,500 g loaf,yes,bestseller;local,4.5,Pune bakehouse,gluten,/product/country-sourdough-loaf
+LL-BAK-004,"Small-Batch Stone-Ground Multigrain Sourdough Loaf with Pumpkin Seeds, Flaxseed, Sunflower Seeds and a Hint of Jaggery (Limited Weekend Bake)",Saffron Oven,bakery,bread,245,275,600 g loaf,yes,new;local,4.4,Pune bakehouse,gluten,/product/small-batch-stone-ground-multigrain-sourdough-loaf-with-pumpkin-seeds-flaxseed-s
+LL-BAK-005,Gluten-Free Brown Bread,Sattva Kitchen,bakery,bread,189,215,350 g loaf,yes,gluten-free;new,4.9,Mumbai bakehouse,,/product/gluten-free-brown-bread
+LL-BAK-006,Ladi Pav,Saffron Oven,bakery,buns-pav,40,45,6 pieces,yes,bestseller;local,3.9,Pune bakehouse,gluten;milk,/product/ladi-pav
+LL-BAK-007,Burger Buns,Saffron Oven,bakery,buns-pav,60,68,4 buns,yes,,4.9,Pune bakehouse,gluten;sesame;milk,/product/burger-buns
+LL-BAK-008,Garlic Bread Loaf,Saffron Oven,bakery,bread,99,115,250 g,yes,,4.8,Pune bakehouse,gluten;milk,/product/garlic-bread-loaf
+LL-BAK-009,Butter Croissant,Saffron Oven,bakery,cakes-pastries,120,135,2 pieces,yes,bestseller,4.8,Mumbai bakehouse,gluten;milk;egg,/product/butter-croissant
+LL-BAK-010,Chocolate Truffle Cake,Saffron Oven,bakery,cakes-pastries,549,620,500 g cake,yes,bestseller,4.9,Pune bakehouse,gluten;milk;egg;soy,/product/chocolate-truffle-cake
+LL-BAK-011,Blueberry Muffins,Saffron Oven,bakery,cakes-pastries,140,160,2 pieces,yes,new,4.9,Pune bakehouse,gluten;milk;egg,/product/blueberry-muffins
+LL-BAK-012,Vegan Banana Walnut Loaf,Sattva Kitchen,bakery,cakes-pastries,189,215,300 g loaf,yes,vegan;new,3.8,Mumbai bakehouse,gluten;nuts,/product/vegan-banana-walnut-loaf
+LL-BAK-013,Nankhatai,Saffron Oven,bakery,cookies-rusks,110,125,200 g,yes,bestseller;local,3.9,Pune bakehouse,gluten;milk;nuts,/product/nankhatai
+LL-BAK-014,Almond Biscotti,Saffron Oven,bakery,cookies-rusks,199,225,180 g,yes,,3.8,Mumbai bakehouse,gluten;nuts;egg,/product/almond-biscotti
+LL-BAK-015,Atta Jeera Rusk,Saffron Oven,bakery,cookies-rusks,75,85,300 g,yes,local,4.3,Pune bakehouse,gluten,/product/atta-jeera-rusk
+LL-BAK-016,Rainbow Birthday Cupcakes,Saffron Oven,bakery,cakes-pastries,299,340,6 pieces,no,,4,Pune bakehouse,gluten;milk;egg,/product/rainbow-birthday-cupcakes
+LL-PAN-001,Classic Basmati Rice,Sattva Kitchen,pantry,rice-grains,169,199,1 kg,yes,gluten-free;bestseller,4.2,Haryana,,/product/classic-basmati-rice
+LL-PAN-002,Extra-Aged Basmati Rice Premium,Sattva Kitchen,pantry,rice-grains,249,289,1 kg,yes,gluten-free,3.8,Haryana,,/product/extra-aged-basmati-rice-premium
+LL-PAN-003,Ambemohar Rice,Mulshi Valley Millers,pantry,rice-grains,135,155,1 kg,yes,gluten-free;local,4.9,"Mulshi, Maharashtra",,/product/ambemohar-rice
+LL-PAN-004,Organic Brown Rice,Nilgiri Organics,pantry,rice-grains,179,210,1 kg,yes,organic;gluten-free;vegan,3.9,"Wayanad, Kerala",,/product/organic-brown-rice
+LL-PAN-005,Thick Poha,Mulshi Valley Millers,pantry,rice-grains,59,68,500 g,yes,gluten-free;local,3.9,"Mulshi, Maharashtra",,/product/thick-poha
+LL-PAN-006,Sharbati Whole Wheat Atta,Mulshi Valley Millers,pantry,atta-flours,29,33,1 kg,yes,bestseller;local,4,"Sehore, Madhya Pradesh",gluten,/product/sharbati-whole-wheat-atta
+LL-PAN-007,Stone-Ground Besan,Mulshi Valley Millers,pantry,atta-flours,79,90,500 g,yes,vegan;gluten-free;local,3.7,"Latur, Maharashtra",,/product/stone-ground-besan
+LL-PAN-008,Ragi Flour,Kaveri Hills Growers,pantry,atta-flours,85,95,500 g,yes,vegan;gluten-free;local,4.8,"Tumakuru, Karnataka",,/product/ragi-flour
+LL-PAN-009,Toor Dal,Sattva Kitchen,pantry,pulses-dals,169,190,1 kg,yes,vegan;gluten-free,3.8,"Gulbarga, Karnataka",,/product/toor-dal
+LL-PAN-010,Yellow Moong Dal,Sattva Kitchen,pantry,pulses-dals,99,115,500 g,yes,vegan;gluten-free,4.9,"Indore, Madhya Pradesh",,/product/yellow-moong-dal
+LL-PAN-011,Chana Dal,Sattva Kitchen,pantry,pulses-dals,119,135,1 kg,yes,vegan;gluten-free,4.4,"Latur, Maharashtra",,/product/chana-dal
+LL-PAN-012,Rajma Chitra,Sattva Kitchen,pantry,pulses-dals,139,160,500 g,yes,vegan;gluten-free,4.9,"Jammu, J&K",,/product/rajma-chitra
+LL-PAN-013,Kabuli Chana,Sattva Kitchen,pantry,pulses-dals,109,125,500 g,yes,vegan;gluten-free,4.4,Madhya Pradesh,,/product/kabuli-chana
+LL-PAN-014,Cold-Pressed Groundnut Oil,Gaon Ghani,pantry,oils,289,335,1 L,yes,vegan;gluten-free;local,4.3,"Latur, Maharashtra",,/product/cold-pressed-groundnut-oil
+LL-PAN-015,Extra Virgin Olive Oil,Terra Olea,pantry,oils,599,699,500 ml,yes,vegan;gluten-free,4.4,Imported from Spain,,/product/extra-virgin-olive-oil
+LL-PAN-016,Kachi Ghani Mustard Oil,Gaon Ghani,pantry,oils,199,230,1 L,yes,vegan;gluten-free,4.6,"Bharatpur, Rajasthan",,/product/kachi-ghani-mustard-oil
+LL-PAN-017,Cold-Pressed Coconut Oil,Konkan Coast Farms,pantry,oils,179,205,500 ml,yes,vegan;gluten-free;new,3.8,"Ratnagiri, Maharashtra",,/product/cold-pressed-coconut-oil
+LL-PAN-018,Turmeric Powder (Haldi),Spice Lane,pantry,spices-masalas,75,85,200 g,yes,vegan;gluten-free;bestseller,4.3,"Sangli, Maharashtra",,/product/turmeric-powder-haldi
+LL-PAN-019,Kashmiri Red Chilli Powder,Spice Lane,pantry,spices-masalas,95,110,100 g,yes,vegan;gluten-free,4.1,"Byadgi, Karnataka",,/product/kashmiri-red-chilli-powder
+LL-PAN-020,Kitchen King Garam Masala,Spice Lane,pantry,spices-masalas,85,95,100 g,yes,vegan;gluten-free;bestseller,4.6,"Pune, Maharashtra",,/product/kitchen-king-garam-masala
+LL-PAN-021,Whole Cumin Seeds (Jeera),Spice Lane,pantry,spices-masalas,69,79,100 g,yes,vegan;gluten-free,3.9,"Unjha, Gujarat",,/product/whole-cumin-seeds-jeera
+LL-PAN-022,Tellicherry Black Pepper,Spice Lane,pantry,spices-masalas,129,149,50 g,yes,vegan;gluten-free,4,"Wayanad, Kerala",,/product/tellicherry-black-pepper
+LL-PAN-023,Himalayan Pink Salt,Spice Lane,pantry,spices-masalas,79,90,1 kg,yes,vegan;gluten-free,4.5,Khewra mine,,/product/himalayan-pink-salt
+LL-PAN-024,Pav Bhaji Masala,Spice Lane,pantry,spices-masalas,59,68,100 g,yes,vegan;local,3.7,"Pune, Maharashtra",,/product/pav-bhaji-masala
+LL-PAN-025,Crunchy Peanut Butter,Nutty Lane,pantry,sauces-spreads,249,290,340 g,yes,vegan;gluten-free;bestseller,4.8,"Junagadh, Gujarat",peanuts,/product/crunchy-peanut-butter
+LL-PAN-026,Homestyle Mango Pickle,Tiffin Tales,pantry,sauces-spreads,175,199,400 g,yes,vegan;local,4.3,"Ratnagiri, Maharashtra",,/product/homestyle-mango-pickle
+LL-PAN-027,Tomato Ketchup,Tiffin Tales,pantry,sauces-spreads,129,149,500 g,yes,vegan,3.8,"Pune, Maharashtra",,/product/tomato-ketchup
+LL-PAN-028,Strawberry Fruit Jam,Tiffin Tales,pantry,sauces-spreads,149,170,350 g,yes,vegan,4.2,"Mahabaleshwar, Maharashtra",,/product/strawberry-fruit-jam
+LL-PAN-029,Rolled Oats,Sattva Kitchen,pantry,breakfast,189,220,1 kg,yes,vegan;bestseller,3.9,"Imported from Australia, packed in Pune",gluten,/product/rolled-oats
+LL-PAN-030,Fruit & Nut Muesli,Sattva Kitchen,pantry,breakfast,299,345,500 g,yes,new,3.7,Packed in Pune,gluten;nuts,/product/fruit-nut-muesli
+LL-PAN-031,Little Sprout Baby Cereal: Rice & Banana,Little Sprout,pantry,breakfast,249,275,300 g,yes,new,4.2,Made in India,milk;soy,/product/little-sprout-baby-cereal-rice-banana
+LL-PAN-032,Organic Jaggery Powder,Nilgiri Organics,pantry,sweeteners,99,115,500 g,yes,organic;vegan;gluten-free;local,3.8,"Kolhapur, Maharashtra",,/product/organic-jaggery-powder
+LL-PAN-033,Raw Forest Honey,Sahyadri Bee Co.,pantry,sweeteners,349,399,500 g,yes,gluten-free;local;new,3.9,Western Ghats,,/product/raw-forest-honey
+LL-PAN-034,Alphonso Mango Pulp,Konkan Coast Farms,pantry,sweeteners,229,260,850 g tin,yes,vegan;gluten-free;bestseller,4.9,"Ratnagiri, Maharashtra",,/product/alphonso-mango-pulp
+LL-PAN-035,Raw Cane Sugar,Mulshi Valley Millers,pantry,sweeteners,79,90,1 kg,yes,vegan;gluten-free,4.6,"Kolhapur, Maharashtra",,/product/raw-cane-sugar
+LL-BEV-001,Assam CTC Tea,Chai Wallah Co.,beverages,tea,249,285,500 g,yes,bestseller;vegan,4.9,"Dibrugarh, Assam",,/product/assam-ctc-tea
+LL-BEV-002,Darjeeling First Flush,Chai Wallah Co.,beverages,tea,399,460,100 g,yes,vegan;new,3.9,"Makaibari, Darjeeling",,/product/darjeeling-first-flush
+LL-BEV-003,Organic Masala Chai Blend,Chai Wallah Co.,beverages,tea,99,115,250 g,yes,organic;vegan,4.4,Assam and Kerala,,/product/organic-masala-chai-blend
+LL-BEV-004,Free Sample: Masala Chai Trial Sachet,Chai Wallah Co.,beverages,tea,0,40,1 sachet (10 g),yes,new,4.6,Assam and Kerala,,/product/free-sample-masala-chai-trial-sachet
+LL-BEV-005,Green Tea Bags,Chai Wallah Co.,beverages,tea,179,205,25 bags,yes,vegan;gluten-free,4.3,"Munnar, Kerala",,/product/green-tea-bags
+LL-BEV-006,South Indian Filter Coffee 80:20,Kaapi Kottai,beverages,coffee,289,330,500 g,yes,bestseller;local,3.7,"Chikmagalur, Karnataka",,/product/south-indian-filter-coffee-80-20
+LL-BEV-007,Instant Coffee Granules,Kaapi Kottai,beverages,coffee,249,280,100 g jar,yes,,4.2,"Chikmagalur, Karnataka",,/product/instant-coffee-granules
+LL-BEV-008,Cold Brew Coffee,Kaapi Kottai,beverages,coffee,129,150,250 ml bottle,yes,new,4.4,"Chikmagalur, Karnataka",,/product/cold-brew-coffee
+LL-BEV-009,Cold-Pressed Orange Juice,Pressed & Co.,beverages,juices,169,190,1 L bottle,yes,vegan,3.7,"Nagpur, Maharashtra",,/product/cold-pressed-orange-juice
+LL-BEV-010,Pomegranate Juice,Pressed & Co.,beverages,juices,99,115,200 ml,yes,vegan;gluten-free,4.2,"Solapur, Maharashtra",,/product/pomegranate-juice
+LL-BEV-011,Tender Coconut Water,Konkan Coast Farms,beverages,juices,59,65,200 ml,yes,vegan;gluten-free;local,3.8,"Ratnagiri, Maharashtra",,/product/tender-coconut-water
+LL-BEV-012,Lime Sparkling Water,Fizz Lane,beverages,water-soda,240,270,6 x 330 ml cans,yes,vegan;gluten-free;new,4.8,Made in Pune,,/product/lime-sparkling-water
+LL-BEV-013,Natural Mineral Water,Fizz Lane,beverages,water-soda,192,216,12 x 1 L bottles,yes,vegan;gluten-free,4.5,Himalayan foothills,,/product/natural-mineral-water
+LL-BEV-014,Kokum Sherbet,Konkan Coast Farms,beverages,juices,189,215,750 ml,yes,vegan;local,3.9,"Sindhudurg, Maharashtra",,/product/kokum-sherbet
+LL-BEV-015,Ragi Malt Health Drink,Sattva Kitchen,beverages,health-drinks,299,349,500 g,yes,gluten-free;new,3.7,Made in India,milk,/product/ragi-malt-health-drink
+LL-SNA-001,Bhakarwadi,Chitale Lane Sweets,snacks,chips-namkeen,99,115,200 g,yes,bestseller;local,4.3,"Pune, Maharashtra",gluten;sesame,/product/bhakarwadi
+LL-SNA-002,Kerala Banana Chips,Kaveri Hills Growers,snacks,chips-namkeen,89,100,200 g,yes,vegan;gluten-free;local,4.4,"Thrissur, Kerala",,/product/kerala-banana-chips
+LL-SNA-003,Peri Peri Roasted Makhana,Fox Nut Co.,snacks,chips-namkeen,129,150,90 g,yes,vegan;gluten-free;new,3.8,"Madhubani, Bihar",,/product/peri-peri-roasted-makhana
+LL-SNA-004,Masala Peanuts,Chitale Lane Sweets,snacks,chips-namkeen,55,65,150 g,yes,vegan;gluten-free,4.8,"Junagadh, Gujarat",peanuts;gluten,/product/masala-peanuts
+LL-SNA-005,Methi Khakhra,Gujarat Gold,snacks,chips-namkeen,85,98,200 g,yes,vegan;bestseller,4.4,"Ahmedabad, Gujarat",gluten,/product/methi-khakhra
+LL-SNA-006,Whole Wheat Digestive Biscuits,Hearth Biscuit Co.,snacks,biscuits,65,75,400 g,yes,vegan,4.9,"Pune, Maharashtra",gluten,/product/whole-wheat-digestive-biscuits
+LL-SNA-007,Marie Gold Biscuits,Hearth Biscuit Co.,snacks,biscuits,45,50,250 g,yes,vegan,4.5,"Pune, Maharashtra",gluten,/product/marie-gold-biscuits
+LL-SNA-008,California Almonds,Orchard & Co.,snacks,nuts-dried-fruit,289,335,500 g,yes,vegan;gluten-free;bestseller,4.6,"California, USA",nuts,/product/california-almonds
+LL-SNA-009,W320 Cashews,Orchard & Co.,snacks,nuts-dried-fruit,349,399,250 g,yes,vegan;gluten-free,3.7,Goa,nuts,/product/w320-cashews
+LL-SNA-010,Walnut Kernels,Orchard & Co.,snacks,nuts-dried-fruit,449,520,250 g,yes,vegan;gluten-free,4,Kashmir,nuts,/product/walnut-kernels
+LL-SNA-011,Golden Raisins,Orchard & Co.,snacks,nuts-dried-fruit,149,170,250 g,yes,vegan;gluten-free,4.5,"Sangli, Maharashtra",,/product/golden-raisins
+LL-SNA-012,70% Dark Chocolate,Cacao Lane,snacks,chocolates,189,215,100 g bar,yes,vegan;new,4.6,"Made in Mumbai, cocoa from Kerala",milk;soy,/product/70-dark-chocolate
+LL-SNA-013,Hazelnut Milk Chocolate,Cacao Lane,snacks,chocolates,169,195,100 g bar,yes,,4.8,Made in Mumbai,milk;nuts;soy,/product/hazelnut-milk-chocolate
+LL-SNA-014,Date & Almond Energy Bars,Nutty Lane,snacks,healthy-bars,299,345,6 bars (210 g),yes,vegan;gluten-free;new,3.7,Made in Pune,nuts,/product/date-almond-energy-bars
+LL-SNA-015,Protein Bar: Peanut Butter Crunch,Nutty Lane,snacks,healthy-bars,649,720,6 bars (360 g),yes,bestseller,3.9,Made in Pune,peanuts;milk;soy,/product/protein-bar-peanut-butter-crunch
+LL-SNA-016,Trail Mix Energy Blend,Orchard & Co.,snacks,nuts-dried-fruit,249,285,300 g,yes,vegan;gluten-free,3.8,Packed in Pune,nuts,/product/trail-mix-energy-blend
+LL-HOU-001,Lemon Dishwash Liquid,Greenleaf Home,household,cleaning,139,160,750 ml,yes,vegan,3.7,"Pune, Maharashtra",,/product/lemon-dishwash-liquid
+LL-HOU-002,Neem Floor Cleaner,Greenleaf Home,household,cleaning,189,215,1 L,yes,vegan,4.9,"Pune, Maharashtra",,/product/neem-floor-cleaner
+LL-HOU-003,Surface Disinfectant Spray,Greenleaf Home,household,cleaning,179,205,500 ml,yes,new,4.7,"Pune, Maharashtra",,/product/surface-disinfectant-spray
+LL-HOU-004,Liquid Laundry Detergent,Greenleaf Home,household,laundry,349,399,2 L,yes,bestseller,4.5,"Pune, Maharashtra",,/product/liquid-laundry-detergent
+LL-HOU-005,Fabric Softener: Lavender,Greenleaf Home,household,laundry,229,265,1 L,yes,,4.2,"Pune, Maharashtra",,/product/fabric-softener-lavender
+LL-HOU-006,Kitchen Paper Towels,Pure Petal,household,paper-disposables,169,195,2 rolls,yes,,4.8,Made in India,,/product/kitchen-paper-towels
+LL-HOU-007,Compostable Garbage Bags,Greenleaf Home,household,paper-disposables,149,175,30 bags (medium),yes,vegan;new,4.1,Made in India,,/product/compostable-garbage-bags
+LL-HOU-008,Aluminium Foil,Pure Petal,household,paper-disposables,199,225,72 m roll,yes,,4.9,Made in India,,/product/aluminium-foil
+LL-HOU-009,Cling Film Wrap (100 m),Pure Petal,household,paper-disposables,179,205,100 m roll,no,,4.7,Made in India,,/product/cling-film-wrap-100-m
+LL-HOU-010,Neem & Tulsi Bathing Soap,Pure Petal,household,personal-care,199,230,4 x 100 g,yes,vegan;organic,3.8,"Pune, Maharashtra",,/product/neem-tulsi-bathing-soap
+LL-HOU-011,Bamboo Toothbrush,Pure Petal,household,personal-care,149,175,Pack of 4,yes,vegan;new,4.3,Made in India,,/product/bamboo-toothbrush
+LL-HOU-012,Hand Wash Refill Pouch,Pure Petal,household,personal-care,119,140,750 ml,yes,vegan,4.7,"Pune, Maharashtra",,/product/hand-wash-refill-pouch
+LL-KIT-001,Non-Stick Kadhai 24 cm,Hearth & Hob,kitchenware,cookware,899,1199,1 piece,yes,bestseller,4.1,Made in India,,/product/non-stick-kadhai-24-cm
+LL-KIT-002,Aluminium Pressure Cooker 3 L,Hearth & Hob,kitchenware,cookware,1149,1450,3 L,yes,,4.2,Made in India,,/product/aluminium-pressure-cooker-3-l
+LL-KIT-003,Cast Iron Tawa 10 inch,Hearth & Hob,kitchenware,cookware,799,999,1 piece,yes,new,4,Made in India,,/product/cast-iron-tawa-10-inch
+LL-KIT-004,Mixer Grinder 750 W,Hearth & Hob,kitchenware,appliances,3499,4599,1 unit with 3 jars,yes,bestseller,4.3,Made in India,,/product/mixer-grinder-750-w
+LL-KIT-005,Electric Kettle 1.5 L,Hearth & Hob,kitchenware,appliances,1299,1699,1 unit,yes,,4.5,Made in India,,/product/electric-kettle-1-5-l
+LL-KIT-006,Digital Air Fryer 4 L,Hearth & Hob,kitchenware,appliances,5999,7999,1 unit,yes,new,4.5,Made in India,,/product/digital-air-fryer-4-l
+LL-KIT-007,Hand Blender 400 W,Hearth & Hob,kitchenware,appliances,1799,2299,1 unit,no,,4.5,Made in India,,/product/hand-blender-400-w
+LL-KIT-008,Borosilicate Glass Containers Set of 5,Hearth & Hob,kitchenware,storage,1099,1399,5 containers with lids,yes,bestseller,4.3,Made in India,,/product/borosilicate-glass-containers-set-of-5
+LL-KIT-009,Stainless Steel 3-Tier Lunch Box,Hearth & Hob,kitchenware,storage,749,949,1 set with bag,yes,,4.8,Made in India,,/product/stainless-steel-3-tier-lunch-box
+LL-KIT-010,"Ceramic Dinner Set, 18 Pieces",Hearth & Hob,kitchenware,tableware,3299,4199,18 pieces,yes,new,4.3,Made in India,,/product/ceramic-dinner-set-18-pieces
+LL-KIT-011,Chef's Knife 8 inch,Hearth & Hob,kitchenware,tools,1249,1599,1 piece,yes,bestseller,4.6,Made in India,,/product/chef-s-knife-8-inch
+LL-KIT-012,Bamboo Chopping Board,Hearth & Hob,kitchenware,tools,549,699,Large 40 x 28 cm,yes,vegan,4.6,Made in India,,/product/bamboo-chopping-board
+LL-KIT-013,Classic Manual Juice Press,Hearth & Hob,kitchenware,tools,649,799,1 piece,yes,,4.4,Made in India,,/product/classic-manual-juice-press

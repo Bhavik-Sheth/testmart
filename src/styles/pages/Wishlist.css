@@ -1,0 +1,9 @@
+.wl-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4); align-items: center; }
+.wl-list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.wl-item { display: flex; flex-direction: column; gap: var(--space-2); height: 100%; }
+.wl-item .product-image { width: 100%; height: auto; border-radius: var(--radius-sm); background: var(--surface-2); }
+.wl-item h2 { font-size: 1.05rem; margin: 0; overflow-wrap: anywhere; }
+.wl-item__btns { margin-top: auto; display: flex; flex-wrap: wrap; gap: .5rem; }
+.wl-share { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: var(--space-4); }
+.wl-share input { flex: 1 1 260px; min-width: 0; }
+.wl-shared { margin-bottom: var(--space-5); }

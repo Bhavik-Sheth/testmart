@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#2f7d3b" />
+    <title>Larder &amp; Lane Market | Fresh from the farm lane to your larder</title>
+    <meta name="description" content="Larder & Lane Market is an online grocery and market store: fresh produce, dairy, bakery, pantry, beverages, snacks, household and kitchenware, delivered in Pune, Mumbai, Bengaluru, Hyderabad and Ahmedabad." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Apply the saved theme before first paint (avoids a flash). Falls back to the system preference via CSS.
+      try { var t = JSON.parse(localStorage.getItem('ll.theme')); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    </script>
+    <script>
+      // GitHub Pages SPA fallback (pairs with public/404.html). Restores "/?/shop/produce" to "/shop/produce".
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) { return s.replace(/~and~/g, '&'); }).join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      }(window.location));
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Larder & Lane Market",
+      "alternateName": "Larder & Lane",
+      "slogan": "Fresh from the farm lane to your larder.",
+      "foundingDate": "2016",
+      "foundingLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" } },
+      "email": "support@larderlane.test",
+      "telephone": "+91 20 4000 1234",
+      "areaServed": ["Pune", "Mumbai", "Bengaluru", "Hyderabad", "Ahmedabad"],
+      "contactPoint": [{
+        "@type": "ContactPoint", "contactType": "customer support", "telephone": "+91 20 4000 1234", "email": "support@larderlane.test",
+        "availableLanguage": ["English", "Hindi", "Marathi"],
+        "hoursAvailable": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "21:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "18:00" }
+        ]
+      }]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Larder &amp; Lane Market needs JavaScript to run. Please enable it to browse the store.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- SPARK EMBED START: paste the snippet from the Spark dashboard here -->
+    <script src="/spark-loader.js"></script>
+    <!-- SPARK EMBED END -->
+  </body>
+</html>

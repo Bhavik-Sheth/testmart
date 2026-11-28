@@ -1,0 +1,23 @@
+.cart-line { display: grid; grid-template-columns: 84px 1fr; gap: var(--space-3) var(--space-4); padding: var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.cart-line + .cart-line { margin-top: var(--space-3); }
+.cart-line__img { width: 84px; height: 84px; border-radius: var(--radius-sm); background: var(--surface-2); }
+.cart-line__name { margin: 0 0 .15rem; font-size: 1.05rem; overflow-wrap: anywhere; }
+.cart-line__controls { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); justify-content: space-between; }
+.cart-line__actions { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+.cart-line__total { font-weight: 700; }
+.cart-list { list-style: none; padding: 0; margin: 0; }
+.cart-summary { position: sticky; top: calc(var(--header-h) + 12px); display: grid; gap: var(--space-3); }
+@media (max-width: 899px) { .cart-summary { position: static; } }
+.cart-summary dl { margin: 0; display: grid; grid-template-columns: 1fr auto; gap: .4rem 1rem; }
+.cart-summary dd { margin: 0; text-align: right; }
+.cart-summary__total { border-top: 1px solid var(--border); padding-top: var(--space-3); font-size: 1.2rem; font-weight: 700; }
+.cart-progress { display: grid; gap: .4rem; padding: var(--space-3) var(--space-4); background: var(--primary-soft); border-radius: var(--radius); margin-bottom: var(--space-4); }
+.cart-progress progress { width: 100%; height: .7rem; accent-color: var(--primary); }
+.cart-promo form { display: flex; gap: .5rem; }
+.cart-promo input { flex: 1; min-width: 0; text-transform: uppercase; }
+.cart-promo__applied { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.cart-saved { margin-top: var(--space-6); }
+.cart-saved__item { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.cart-saved__item + .cart-saved__item { margin-top: var(--space-2); }
+.cart-saved__item .product-image { width: 56px; height: 56px; flex: none; }
+.cart-saved__item .grow { min-width: 0; }

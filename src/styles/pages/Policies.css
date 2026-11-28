@@ -1,0 +1,15 @@
+.pol-layout { display: grid; grid-template-columns: 260px 1fr; gap: var(--space-6); align-items: start; }
+.pol-side { position: sticky; top: 90px; }
+.pol-side__h, .pol-toc__h { font-size: 1rem; margin: 0 0 .5rem; }
+.pol-side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .2rem; }
+.pol-side a { display: block; padding: .45rem .7rem; border-radius: var(--radius); text-decoration: none; color: var(--text); }
+.pol-side a:hover, .pol-side a.is-active { background: var(--primary-soft); font-weight: 700; }
+.pol-toc { margin-bottom: var(--space-5); }
+.pol-toc ol { margin: 0; padding-left: 1.2rem; }
+.pol-section { scroll-margin-top: 90px; }
+@media (max-width: 800px) { .pol-layout { grid-template-columns: 1fr; } .pol-side { position: static; } }
+@media print {
+  .site-header, .site-footer, .topbar, .breadcrumbs, .cookie-banner, .toast-region, .pol-no-print { display: none !important; }
+  .pol-layout { display: block; }
+  body { background: #fff; color: #000; }
+}

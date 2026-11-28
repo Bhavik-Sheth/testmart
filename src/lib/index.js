@@ -1,0 +1,10 @@
+// Barrel for non-component helpers: import { formatINR, searchProducts, applyPromo } from '../lib';
+export * from './format.js';
+export * from './catalogue.js';
+export * from './promo.js';
+export * from './delivery.js';
+export * from './loyalty.js';
+export * from './storage.js';
+export * from './utils.js';
+export * from './usePageMeta.js';
+export { productSvgString, productSvgDataUri } from './productSvg.js';

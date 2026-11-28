@@ -1,0 +1,22 @@
+{
+  "name": "spark-testmart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Larder & Lane Market - a fictional grocery store used as a test harness for Spark and website AI assistants.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/gen-api.mjs && node scripts/gen-sitemap.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

@@ -1,0 +1,23 @@
+.acc-auth { display: grid; gap: var(--space-5); }
+@media (min-width: 860px) { .acc-auth { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
+.acc-form { display: grid; gap: var(--space-4); }
+.acc-hint { border-left: 4px solid var(--info); }
+.acc-hint code { background: var(--surface); padding: .1rem .4rem; border-radius: 4px; border: 1px solid var(--border); overflow-wrap: anywhere; }
+.acc-switch { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+.acc-welcome { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: space-between; align-items: center; margin-bottom: var(--space-4); }
+.acc-stats { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); margin-bottom: var(--space-5); }
+.acc-stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); }
+.acc-stat__label { color: var(--text-muted); font-size: .85rem; margin: 0; }
+.acc-stat__value { font-size: 1.6rem; font-weight: 700; font-family: var(--font-display); margin: 0; }
+.acc-tier { display: inline-block; padding: .15rem .7rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.acc-progress { width: 100%; height: .7rem; accent-color: var(--primary); }
+.acc-order { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); }
+.acc-order + .acc-order { margin-top: var(--space-3); }
+.acc-order__head { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: space-between; align-items: center; }
+.acc-list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-3); }
+.acc-addr { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); }
+.acc-addr__btns { display: flex; gap: .5rem; flex-wrap: wrap; align-items: flex-start; }
+.acc-grid { display: grid; gap: var(--space-3) var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.acc-prefs { border: 0; padding: 0; margin: 0; display: grid; gap: .6rem; }
+.acc-prefs legend { font-weight: 650; padding: 0; margin-bottom: .4rem; }
+.acc-sub { margin-top: var(--space-5); }

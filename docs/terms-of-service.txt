@@ -1,0 +1,60 @@
+LARDER & LANE MARKET: TERMS OF SERVICE
+Version 3.0 | Effective 1 October 2026
+
+1. ACCEPTANCE
+By using the website or placing an order you agree to these Terms. If you do not agree, please do not use the service. You must be at least 18 years old to place an order, or use the service under the supervision of a parent or guardian.
+
+2. DEFINITIONS
+"Service" means the Larder & Lane website, apps, and ordering systems.
+"We/us" means Larder & Lane Market, founded 2016 in Pune, India.
+"You" means the person using the Service.
+"Order" means a confirmed purchase of goods through the Service.
+"Wallet" means the Larder Wallet, a prepaid balance usable only on our Service.
+
+3. ACCOUNTS
+3.1 You are responsible for keeping your login details confidential.
+3.2 You must give accurate details. We may suspend accounts with false information.
+3.3 One person may hold one account.
+
+4. PRICES, MRP AND PAYMENT
+4.1 Prices are in Indian Rupees (INR, ₹) and include applicable taxes.
+4.2 We accept UPI, cards (Visa, Mastercard, RuPay, Amex), net banking, Larder Wallet, and cash on delivery. Cash on delivery (COD) is available only on orders of ₹5,000 or less.
+4.3 Prices and stock can change without notice. If a product is wrongly priced, we may cancel the order and refund you in full.
+4.4 Orders are accepted only when we send an order confirmation.
+
+5. PROMOTIONS
+Promo codes are subject to the Promo Codes FAQ. Only one code can be used per order. We may withdraw a code at any time.
+
+6. DELIVERY
+Delivery is subject to the Shipping & Delivery Policy. Risk in the goods passes to you on delivery.
+
+7. RETURNS AND REFUNDS
+Returns and refunds are subject to the Returns & Refunds Policy (current version 3.0). Older versions, including the 2023 policy, no longer apply.
+
+8. FOOD SAFETY AND ALLERGENS
+Product pages list allergens to the best of our knowledge. Please read the Allergen & Food Safety document. We cannot guarantee that any product is free from traces of allergens.
+
+9. ACCEPTABLE USE
+You must not: (a) use bots or scrapers to disrupt the Service; (b) attempt to access other users' accounts; (c) post unlawful or abusive reviews; (d) misuse promo codes or referral links.
+
+10. INTELLECTUAL PROPERTY
+All content, logos and the tagline "Fresh from the farm lane to your larder." belong to Larder & Lane Market or its licensors.
+
+11. LIMITATION OF LIABILITY
+To the extent permitted by law, our total liability for any claim relating to an Order is limited to the amount you paid for that Order. We are not liable for indirect or consequential loss.
+
+12. PRIVACY
+Our handling of personal data is described in the Privacy Policy.
+
+13. CHANGES
+We may update these Terms. We will give notice of material changes at least 15 days before they take effect, by email or on the website.
+
+14. GOVERNING LAW AND JURISDICTION
+These Terms are governed by the laws of India. The courts at Pune, Maharashtra have exclusive jurisdiction over any dispute.
+
+15. DISPUTE RESOLUTION
+Before going to court, please contact support@larderlane.test. We will try to resolve your complaint within 15 days. Unresolved disputes may be referred to mediation in Pune before litigation.
+
+16. CONTACT
+Larder & Lane Market, Pune, India. Email support@larderlane.test | Phone +91 20 4000 1234 | WhatsApp +91 98000 12345.
+Support hours: Mon-Sat 8:00-21:00 IST, Sun 9:00-18:00 IST.

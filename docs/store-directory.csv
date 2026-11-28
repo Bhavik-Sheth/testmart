@@ -1,0 +1,7 @@
+store_id,name,city,address,pincode,hours,phone,services,lat,lng,notes
+st-pune-koregaon,Larder & Lane Koregaon Park (Flagship),Pune,"Shop 1-4, Lane 6, North Main Road, Koregaon Park, Pune, Maharashtra",411001,Daily 7:00-23:00,+91 20 4000 1201,cafe;pickup;pharmacy;delivery,18.5362,73.8938,Flagship store
+st-pune-baner,Larder & Lane Baner,Pune,"Ground Floor, Orchid Plaza, Baner Road, Baner, Pune, Maharashtra",411045,Daily 7:00-23:00,+91 20 4000 1202,pickup;delivery,18.5590,73.7868,
+st-mumbai-bandra,Larder & Lane Bandra West,Mumbai,"14 Linking Road, Bandra West, Mumbai, Maharashtra",400050,Daily 7:00-23:00,+91 22 4000 1203,pickup;delivery,19.0596,72.8295,
+st-mumbai-powai,Larder & Lane Powai,Mumbai,"Hiranandani Gardens Market, Central Avenue, Powai, Mumbai, Maharashtra",400076,Open 24x7,+91 22 4000 1204,pickup;delivery,19.1176,72.9060,Open 24 hours all days
+st-blr-indiranagar,Larder & Lane Indiranagar,Bengaluru,"100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka",560038,Daily 7:00-23:00,+91 80 4000 1205,pickup;delivery,12.9784,77.6408,
+st-hyd-jubilee,Larder & Lane Jubilee Hills,Hyderabad,"Road No. 36, Jubilee Hills, Hyderabad, Telangana",500033,Daily 7:00-23:00,+91 40 4000 1206,pickup;delivery,17.4326,78.4071,
