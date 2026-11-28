@@ -50,7 +50,21 @@
     <noscript>Larder &amp; Lane Market needs JavaScript to run. Please enable it to browse the store.</noscript>
     <script type="module" src="/src/main.jsx"></script>
     <!-- SPARK EMBED START: paste the snippet from the Spark dashboard here -->
-    <script src="/spark-loader.js"></script>
+    <!-- Spark: add this snippet to every page (footer/site-wide), not homepage only -->
+    <script src="https://unpkg.com/@helllo-ai/spark-chat-widget@staging/agent-chat.spark-core.staging.js"></script>
+    <script>
+      window.AgentChatWidget.init({
+        agentId: "ecdd6cbe-1289-4ea5-9ed8-c86945ae0851",
+        embedKey: "IGjyR1fNT751cQKcJCinR9e5fb796NJNvF4FX83NFDw",
+        title: "Testmart Zeta Assistant",
+        primaryColor: "#2563eb",
+        enableGuidedNavigation: true,
+        captureCustomerInfo: true,
+        allowSkipCustomerInfo: true,
+        position: "bottom-right",
+        viewType: 'rail',
+      });
+    </script>
     <!-- SPARK EMBED END -->
   </body>
 </html>

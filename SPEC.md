@@ -48,6 +48,11 @@ the deliberately planted traps in §6.
 for that page load, which is useful for A/B checks of how the widget affects the page.
 The site must never depend on the widget.
 
+**Current state:** the block now holds the Spark dashboard's snippet directly: the unpkg
+`@helllo-ai/spark-chat-widget@staging` script plus an inline `AgentChatWidget.init({...})`
+with the staging agent's config. `spark-loader.js` / `spark-config.js` stay in `public/` but are
+not loaded, so `?spark=off` currently has no effect.
+
 ## 3. Routes (exactly 15 pages, plus a 404 page)
 | # | Path | Page | What it tests |
 |---|------|------|---------------|
