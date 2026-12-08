@@ -55,6 +55,9 @@
     <script>
       window.AgentChatWidget.init({
         agentId: "88901e21-fa8b-44f6-8873-616800cf0eaf",
+        // Local stack only: without these the local build points chat at the page origin (Vercel).
+        apiBaseUrl: "http://localhost:8000",
+        voiceServiceUrl: "http://localhost:8001",
         embedKey: "jO6sZyKLeSxDBrfu2e1dubDtpI30nwSmyp5_cZX_2pA",
         title: "Testmart Zeta Assistant",
         primaryColor: "#2563eb",
